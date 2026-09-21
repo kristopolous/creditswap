@@ -12,6 +12,7 @@
   "dependencies": {
     "@stripe/react-stripe-js": "^6.7.0",
     "@stripe/stripe-js": "^4.0.0",
+    "@tailwindcss/typography": "^0.5.20",
     "@types/pg": "^8.20.0",
     "autoprefixer": "^10.5.2",
     "next": "^14.2.0",
